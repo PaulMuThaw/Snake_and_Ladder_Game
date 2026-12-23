@@ -32,7 +32,7 @@ Snake and Ladder is a simple Python-based board game where players take turns ro
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/PaulMuThaw/Snake_and_Ladder_Game.git
    ```
 
 2. Open the project folder:
@@ -77,4 +77,4 @@ snake-and-ladder/
 
 ## Author
 
-Your Name
+Saw Paul Mu Thaw
